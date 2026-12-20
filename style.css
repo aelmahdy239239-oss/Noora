@@ -2796,3 +2796,52 @@ figure.img-missing,
   line-height: 1.9;
   font-size: 14px;
 }
+
+
+/* Noora album: eye photos and silent motion video */
+.noora-gallery {
+  display: grid;
+  gap: 22px;
+  width: min(100%, 620px);
+  margin: 24px auto 0;
+}
+.noora-photo {
+  margin: 0;
+  padding: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 209, 102, .24);
+  border-radius: 22px;
+  background: linear-gradient(145deg, rgba(255,255,255,.055), rgba(255,255,255,.012));
+  box-shadow: 0 18px 42px rgba(0,0,0,.34);
+}
+.noora-photo img {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  object-fit: contain;
+  border-radius: 14px;
+  background: #080409;
+}
+.noora-photo figcaption,
+.noora-video-wrap p {
+  margin: 10px 4px 2px;
+  color: rgba(255, 244, 238, .78);
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.noora-video-wrap {
+  overflow: hidden;
+  padding: 10px;
+  border: 1px solid rgba(255, 209, 102, .24);
+  border-radius: 22px;
+  background: linear-gradient(145deg, rgba(255,255,255,.055), rgba(255,255,255,.012));
+}
+.noora-video {
+  display: block;
+  width: 100%;
+  max-height: 70svh;
+  object-fit: contain;
+  border-radius: 14px;
+  background: #080409;
+}
