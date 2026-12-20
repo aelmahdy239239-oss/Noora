@@ -575,7 +575,7 @@
 
         if (found.size === buttons.length) {
           setTimeout(() => {
-            line.textContent = "لقيتي كل النجوم. نجمة ناقصة كنتي إنتي.";
+            line.textContent = "لقيتي كل النجوم. وصلتي لكل النجوم، خدي الرسائل معاكي.";
             Vault.mark("stars");
           }, 1400);
         }
@@ -1105,7 +1105,7 @@
         clearTimeout(timer);
         btn.className = "breathe-circle";
         label.textContent = "تاني";
-        if (hint) hint.textContent = "لو حبيتي، نعملها تاني.";
+        if (hint) hint.textContent = "لو حبيتي، خدي نفس وابدئي من جديد.";
         return;
       }
       running = true;
@@ -1533,7 +1533,7 @@
 
   /* =========================================================
      MATRIX HEART
-     letters fall · gather into SALMA · become a heart
+     letters fall · gather into NOORA · become a heart
      ========================================================= */
 
   (function matrixHeart() {
@@ -1549,7 +1549,7 @@
     let H = 0;
     let DPR = 1;
 
-    const POOL = "SALMAILOVEYOU";
+    const POOL = "NOORACALM";
     const PALETTE = [
       "#fff6ec",
       "#fff6ec",      "#fff6ec",
@@ -1686,7 +1686,7 @@
     function build() {
       const count = W < 400 ? 780 : 1080;
       heartPts = buildHeartPoints(count);
-      textPts = buildTextPoints("SALMA", "900", '"Cairo", sans-serif', W * 0.92, H * 0.47, count);
+      textPts = buildTextPoints("NOORA", "900", '"Cairo", sans-serif', W * 0.92, H * 0.47, count);
 
       particles = [];
       for (let i = 0; i < count; i++) {
@@ -1854,7 +1854,7 @@
           "rgba(255,77,109,0.95)",
         );
         drawSpaced(
-          "SALMA",
+          "NOORA",
           W / 2,
           H * 0.535,
           Math.round(W * 0.09),
@@ -1901,7 +1901,7 @@
       });
       ctx.globalAlpha = 1;
       drawSpaced("I LOVE YOU", W / 2, H * 0.435, Math.round(W * 0.048), "700", '"Cairo", sans-serif', W * 0.013, 1, "#fff8f2", "rgba(255,77,109,0.95)");
-      drawSpaced("SALMA", W / 2, H * 0.535, Math.round(W * 0.09), "900", '"Cairo", sans-serif', W * 0.006, 1, "#ffd166", "rgba(255,209,102,0.95)");
+      drawSpaced("NOORA", W / 2, H * 0.535, Math.round(W * 0.09), "900", '"Cairo", sans-serif', W * 0.006, 1, "#ffd166", "rgba(255,209,102,0.95)");
     }
 
     let started = false;
