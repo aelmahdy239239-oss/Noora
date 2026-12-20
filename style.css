@@ -2845,3 +2845,28 @@ figure.img-missing,
   border-radius: 14px;
   background: #080409;
 }
+
+
+/* Clear birthday/password explanation near the top */
+.birthday-note-section {
+  padding-top: 26px;
+  padding-bottom: 30px;
+}
+.birthday-note {
+  width: min(100% - 32px, 720px);
+  margin-inline: auto;
+  padding: 24px 22px;
+  border: 1px solid rgba(255, 209, 102, .42);
+  border-radius: 20px;
+  background: linear-gradient(145deg, rgba(255, 209, 102, .11), rgba(255, 255, 255, .035));
+  box-shadow: 0 14px 38px rgba(0, 0, 0, .22);
+}
+.birthday-note h2 {
+  margin-top: 10px;
+}
+.birthday-note p {
+  max-width: 62ch;
+  margin: 14px auto 0;
+  line-height: 2.05;
+  color: rgba(255, 247, 240, .92);
+}
