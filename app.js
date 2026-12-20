@@ -198,77 +198,6 @@
   })();
 
   /* ---------------------------------------------------------
-     counter — calendar accurate, since 26 Jun 2010
-     --------------------------------------------------------- */
-
-  (function counter() {
-    if (!$("cYears")) return;
-
-    const FROM = new Date(2010, 5, 26, 0, 0, 0);
-    const el = {
-      years: $("cYears"),
-      months: $("cMonths"),
-      days: $("cDays"),
-      hours: $("cHours"),
-      minutes: $("cMinutes"),
-      seconds: $("cSeconds"),
-    };
-    const totalDays = $("cTotalDays");
-    const beats = $("cBeats");
-
-    function breakdown(from, to) {
-      let s = to.getSeconds() - from.getSeconds();
-      let mi = to.getMinutes() - from.getMinutes();
-      let h = to.getHours() - from.getHours();
-      let d = to.getDate() - from.getDate();
-      let m = to.getMonth() - from.getMonth();
-      let yr = to.getFullYear() - from.getFullYear();
-
-      if (s < 0) {
-        s += 60;
-        mi--;
-      }
-      if (mi < 0) {
-        mi += 60;
-        h--;
-      }
-      if (h < 0) {
-        h += 24;
-        d--;
-      }
-      if (d < 0) {
-        m--;
-        d += new Date(to.getFullYear(), to.getMonth(), 0).getDate();
-      }
-      if (m < 0) {
-        m += 12;
-        yr--;
-      }
-      return { yr, m, d, h, mi, s };
-    }
-
-    function tick() {
-      const now = new Date();
-      if (now < FROM) return;
-      const t = breakdown(FROM, now);
-      el.years.textContent = t.yr;
-      el.months.textContent = t.m;
-      el.days.textContent = t.d;
-      el.hours.textContent = String(t.h).padStart(2, "0");
-      el.minutes.textContent = String(t.mi).padStart(2, "0");
-      el.seconds.textContent = String(t.s).padStart(2, "0");
-
-      const days = Math.floor((now - FROM) / 86400000);
-      if (totalDays) totalDays.textContent = days.toLocaleString("en-US");
-      if (beats)
-        beats.textContent = Math.floor(((now - FROM) / 60000) * 72).toLocaleString("en-US");
-    }
-
-    tick();
-    setInterval(tick, 1000);
-  })();
-
-  /* ---------------------------------------------------------
      typing animations
      --------------------------------------------------------- */
 
@@ -977,43 +906,6 @@
     });
   })();
 
-
-  /* ---------------------------------------------------------
-     since we met — 15 Oct 2023, 9:35 PM
-     --------------------------------------------------------- */
-
-  (function since() {
-    if (!$("sDays")) return;
-
-    const FROM = new Date(2023, 9, 15, 21, 35, 0);
-    const dEl = $("sDays");
-    const hEl = $("sHours");
-    const mEl = $("sMinutes");
-    const sEl = $("sSeconds");
-    const tEl = $("sTotalMinutes");
-    const pad = (n) => String(n).padStart(2, "0");
-
-    function tick() {
-      const now = new Date();
-      if (now < FROM) return;
-      let rest = Math.floor((now - FROM) / 1000);
-      const days = Math.floor(rest / 86400);
-      rest -= days * 86400;
-      const hours = Math.floor(rest / 3600);
-      rest -= hours * 3600;
-      const mins = Math.floor(rest / 60);
-      const secs = rest - mins * 60;
-
-      dEl.textContent = days.toLocaleString("en-US");
-      hEl.textContent = pad(hours);
-      mEl.textContent = pad(mins);
-      sEl.textContent = pad(secs);
-      if (tEl) tEl.textContent = Math.floor((now - FROM) / 60000).toLocaleString("en-US");
-    }
-
-    tick();
-    setInterval(tick, 1000);
-  })();
 
   /* ---------------------------------------------------------
      message of the day
