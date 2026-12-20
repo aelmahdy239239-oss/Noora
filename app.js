@@ -1734,25 +1734,13 @@
         ctx.fillRect(0, 0, W, H);
 
         drawSpaced(
-          "I LOVE YOU",
-          W / 2,
-          H * 0.435,
-          Math.round(W * 0.048),
-          "700",
-          '"Cairo", sans-serif',
-          W * 0.013,
-          innerA,
-          "#fff8f2",
-          "rgba(255,77,109,0.95)",
-        );
-        drawSpaced(
           "NOORA",
           W / 2,
-          H * 0.535,
-          Math.round(W * 0.09),
+          H * 0.49,
+          Math.round(W * 0.115),
           "900",
           '"Cairo", sans-serif',
-          W * 0.006,
+          W * 0.008,
           innerA,
           "#ffd166",
           "rgba(255,209,102,0.95)",
@@ -1792,8 +1780,7 @@
         ctx.fillText(p.ch, p.x, p.y);
       });
       ctx.globalAlpha = 1;
-      drawSpaced("I LOVE YOU", W / 2, H * 0.435, Math.round(W * 0.048), "700", '"Cairo", sans-serif', W * 0.013, 1, "#fff8f2", "rgba(255,77,109,0.95)");
-      drawSpaced("NOORA", W / 2, H * 0.535, Math.round(W * 0.09), "900", '"Cairo", sans-serif', W * 0.006, 1, "#ffd166", "rgba(255,209,102,0.95)");
+      drawSpaced("NOORA", W / 2, H * 0.49, Math.round(W * 0.115), "900", '"Cairo", sans-serif', W * 0.008, 1, "#ffd166", "rgba(255,209,102,0.95)");
     }
 
     let started = false;
